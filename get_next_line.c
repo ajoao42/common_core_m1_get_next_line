@@ -63,7 +63,7 @@ static char	*extract(char *line)
 	return (tmp);
 }
 
-char	*get_next_line(intfd)
+char	*get_next_line(int fd)
 {
 	char		*buff;
 	char		*line;
@@ -71,7 +71,7 @@ char	*get_next_line(intfd)
 
 	if (fd < 0 || BUFFER_SIZE <= 0)
 		return (NULL);
-	buff = malloc(sizeof(char) * < BUFFER_SIZE + 1);
+	buff = malloc(sizeof(char) * BUFFER_SIZE + 1);
 	if (!buff)
 		return (NULL);
 	line = readline(fd, buff, bck_up);
