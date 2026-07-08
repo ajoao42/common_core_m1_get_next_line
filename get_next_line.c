@@ -59,7 +59,7 @@ static char	*extract(char *line)
 		tmp = NULL;
 		return (NULL);
 	}
-	lin[i + 1] = '\0';
+	line[i + 1] = '\0';
 	return (tmp);
 }
 
