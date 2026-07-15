@@ -53,6 +53,9 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	tmp = (char *) malloc(sizeof(char) * (ft_strlen(s1) + ft_strlen(s2) + 1));
 	if (!tmp)
 		return (NULL);
+	while (s1[i])
+		tmp[i++] = s1[j++];
+	j = 0;
 	while (s1[j])
 		tmp[i++] = s2[j++];
 	tmp[i] = '\0';
@@ -84,13 +87,10 @@ char	*ft_strdup(const char *s1)
 	int		i;
 
 	len = 0;
-	i = 0;
-	while ()
-	{
+	
+	while (s1[len])
 		len++;
-		i++;
-	}
-	tmp = (char *) malloc(sizeof((char)*len + 1);
+	tmp = malloc(sizeof((char) * len + 1);
 	if(!tmp)
 		return (0);
 	i = 0;
@@ -99,6 +99,6 @@ char	*ft_strdup(const char *s1)
 		tmp[i] = s1[i];
 		i++;
 	}
-	tmp[i] = 0;
+	tmp[i] = '\0';
 	return (tmp);
 }
